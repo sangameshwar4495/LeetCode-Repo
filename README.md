@@ -130,6 +130,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0179-largest-number](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0179-largest-number/) | Medium |
 | [0208-implement-trie-prefix-tree](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0344-reverse-string](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0344-reverse-string/) | Easy |
+| [0392-is-subsequence](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0392-is-subsequence/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0844-backspace-string-compare](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0844-backspace-string-compare/) | Easy |
 | [1268-search-suggestions-system](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/1268-search-suggestions-system/) | Medium |
@@ -173,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0202-happy-number](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0344-reverse-string/) | Easy |
+| [0392-is-subsequence](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0392-is-subsequence/) | Easy |
 | [0455-assign-cookies](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0455-assign-cookies/) | Easy |
 | [0844-backspace-string-compare](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0844-backspace-string-compare/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -382,6 +384,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0198-house-robber](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0198-house-robber/) | Medium |
 | [0322-coin-change](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0322-coin-change/) | Medium |
+| [0392-is-subsequence](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0392-is-subsequence/) | Easy |
 | [0416-partition-equal-subset-sum](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0494-target-sum](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0494-target-sum/) | Medium |
 | [0509-fibonacci-number](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0509-fibonacci-number/) | Easy |
