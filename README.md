@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0001-two-sum/) | Easy |
 | [0076-minimum-window-substring](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0076-minimum-window-substring/) | Hard |
+| [0141-linked-list-cycle](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0202-happy-number/) | Easy |
 | [0208-implement-trie-prefix-tree](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0208-implement-trie-prefix-tree/) | Medium |
 | [0217-contains-duplicate](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0217-contains-duplicate/) | Easy |
@@ -171,6 +172,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0042-trapping-rain-water](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0042-trapping-rain-water/) | Hard |
 | [0061-rotate-list](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0061-rotate-list/) | Medium |
 | [0125-valid-palindrome](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0125-valid-palindrome/) | Easy |
+| [0141-linked-list-cycle](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0202-happy-number/) | Easy |
 | [0283-move-zeroes](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0344-reverse-string/) | Easy |
@@ -184,6 +186,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0141-linked-list-cycle/) | Easy |
 | [0202-happy-number](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0202-happy-number/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -333,6 +336,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0061-rotate-list](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0061-rotate-list/) | Medium |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
+| [0141-linked-list-cycle](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0141-linked-list-cycle/) | Easy |
 | [0206-reverse-linked-list](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0206-reverse-linked-list/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/sangameshwar4495/LeetCode-Repo/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Greedy
